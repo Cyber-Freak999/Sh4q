@@ -430,6 +430,7 @@ sh4q export --latest --format html --output report-redacted.html --redact
 - [Installation](docs/installation.md)
 - [Quick start](docs/quickstart.md)
 - [Operator reference](docs/operator_reference.md)
+- [Scheduled execution](docs/scheduled_execution.md)
 - [Authorised use](docs/authorized_use.md)
 - [Troubleshooting](docs/troubleshooting.md)
 

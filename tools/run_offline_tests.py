@@ -21,6 +21,7 @@ OFFLINE_TESTS = (
     "test_config_schema_version.py",
     "test_enrichment_bounds.py",
     "test_scan_template.py",
+    "test_scheduled_scan.py",
     "test_cli_formatting.py",
     "test_cli_presentation.py",
     "test_column_alignment.py",
